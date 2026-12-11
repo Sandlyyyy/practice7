@@ -129,7 +129,6 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    // Сброс цвета всех кнопок к стандартному
     private void resetButtonsColor() {
         int defaultColor = ContextCompat.getColor(this, R.color.defaultButtonColor);
         ColorStateList defaultTint = ColorStateList.valueOf(defaultColor);
@@ -138,7 +137,6 @@ public class MainActivity extends AppCompatActivity {
         greenButton.setBackgroundTintList(defaultTint);
     }
 
-    // Блокировка / разблокировка ручных кнопок
     private void setManualButtonsEnabled(boolean enabled) {
         redButton.setEnabled(enabled);
         yellowButton.setEnabled(enabled);
