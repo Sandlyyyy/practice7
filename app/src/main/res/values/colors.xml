@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="redColor">#FF0000</color>
+    <color name="yellowColor">#FFFF00</color>
+    <color name="greenColor">#FF00FF00</color>
+
+    <color name="grayColor">#808080</color>
+    <color name="defaultButtonColor">#6200EE</color>
+</resources>
